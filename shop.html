@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Bouquets — Bloom &amp; Co. Floral Studio</title>
+  <meta name="description" content="Browse hand-tied bouquets by occasion — weddings, sympathy, birthdays and just because. Same-day delivery in the Portland metro.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Jost:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="announce">🌿 <strong>Same-day delivery</strong> in the Portland metro when you order before 2pm</div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Bloom &amp; Co. home">
+        <img src="assets/images/flower-mark.svg" alt="" width="34" height="34">
+        <span class="brand-name">Bloom &amp; Co.<small>Floral Studio</small></span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html" class="active" aria-current="page">Shop</a></li>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="cart-open" aria-label="Open shopping cart">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 7h12l1.2 12.2a1.6 1.6 0 0 1-1.6 1.8H6.4a1.6 1.6 0 0 1-1.6-1.8L6 7z"/>
+            <path d="M9 10V6a3 3 0 0 1 6 0v4"/>
+          </svg>
+          <span class="cart-count" id="cart-count"></span>
+        </button>
+        <button class="icon-btn nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= PAGE HERO ================= -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Shop</div>
+        <h1>Shop Bouquets</h1>
+        <p class="lede">Every arrangement is tied by hand when you order — pick the occasion, pick the blooms, and we'll handle the rest.</p>
+
+        <div class="filter-bar" role="group" aria-label="Filter by occasion">
+          <button type="button" class="chip active" data-occasion="all">All Bouquets</button>
+          <button type="button" class="chip" data-occasion="weddings">Weddings</button>
+          <button type="button" class="chip" data-occasion="sympathy">Sympathy</button>
+          <button type="button" class="chip" data-occasion="birthdays">Birthdays</button>
+          <button type="button" class="chip" data-occasion="just-because">Just Because</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRODUCT GRID ================= -->
+    <section class="section" style="padding-top:44px">
+      <div class="container">
+        <p class="mb-2" style="font-size:.9rem;color:var(--ink-faint)"><span id="shop-count"></span> · free delivery on orders over $100</p>
+        <div class="grid grid-3" id="shop-grid"><!-- filled by js/shop.js --></div>
+      </div>
+    </section>
+
+    <!-- ================= WEDDING CTA ================= -->
+    <section class="section alt-bg">
+      <div class="container">
+        <div class="split">
+          <div>
+            <span class="eyebrow">Weddings &amp; Events</span>
+            <h2>Planning a wedding?</h2>
+            <p class="mt-1">From bridal bouquets to full-event florals, we'd love to be part of your day. Our family has styled hundreds of ceremonies — and we keep every consultation personal.</p>
+            <p class="mt-1">Brides &amp; grooms: book a complimentary 30-minute consultation and we'll sketch a floral plan around your vision and budget.</p>
+            <div class="hero-cta mt-2">
+              <a href="contact.html" class="btn btn-primary">Book a Consultation</a>
+              <a data-dyn="phoneHref" href="tel:+15035550142" class="btn btn-outline">Call <span data-dyn="phone">(503) 555-0142</span></a>
+            </div>
+          </div>
+          <div class="split-media">
+            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1200&auto=format&fit=crop"
+                 alt="Elegant wedding table centerpieces with white and blush flowers" data-img="wedding"
+                 loading="lazy" data-fallback="assets/images/fallback.svg" onerror="BLOOM.imgFallback(this)">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand" style="gap:10px">
+            <img src="assets/images/flower-mark.svg" alt="" width="30" height="30" style="filter:brightness(2.4)">
+            <span class="brand-name">Bloom &amp; Co.<small>Floral Studio</small></span>
+          </a>
+          <p class="brand-desc">A family-run flower shop on Hawthorne Boulevard — three generations of hand-tied bouquets, made to order with love.</p>
+          <div class="social-row">
+            <a data-dyn="instagramHref" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H6v3h3v9h3v-9h2.5l.5-3H12V6.5a.5.5 0 0 1 .5-.5H15z"/></svg>
+            </a>
+            <a data-dyn="emailHref" href="mailto:hello@bloomandco.example" aria-label="Email us">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop Bouquets</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Contact &amp; Consultations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit Us</h4>
+          <ul>
+            <li><a data-dyn="address" href="https://maps.google.com/?q=Portland+OR" target="_blank" rel="noopener">2144 SE Hawthorne Blvd, Portland, OR 97214</a></li>
+            <li><a data-dyn="phoneHref" href="tel:+15035550142"><span data-dyn="phone">(503) 555-0142</span></a></li>
+            <li><a data-dyn="email" href="mailto:hello@bloomandco.example">hello@bloomandco.example</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <ul data-dyn="hours"></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> Bloom &amp; Co. Floral Studio. Grown with love in Portland.</span>
+        <span>Same-day delivery · Order before 2pm</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= CART DRAWER ================= -->
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>Your Cart</h2>
+      <button class="icon-btn" id="drawer-close" aria-label="Close cart">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-items" id="drawer-items"></div>
+    <div class="drawer-foot">
+      <div class="drawer-total"><span>Subtotal</span><span id="drawer-subtotal">$0.00</span></div>
+      <a href="checkout.html" class="btn btn-primary btn-block">Checkout</a>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/delivery.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

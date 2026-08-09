@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mother's Day Flowers — Join the List | Bloom &amp; Co. Floral Studio</title>
+  <meta name="description" content="Bloom &amp; Co. is opening our online flower shop soon. Join the list for first dibs on Mother's Day bouquets — same-day delivery in the Portland metro.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Jost:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="announce">🌷 Pre-launch: join the list for first dibs on Mother's Day bouquets</div>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <img class="hero-img" src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?q=80&w=1800&auto=format&fit=crop"
+         alt="A soft pink bouquet of roses and peonies" data-img="heroAlt"
+         data-fallback="assets/images/fallback.svg" onerror="BLOOM.imgFallback(this)">
+    <div class="hero-content" style="max-width:760px;margin:0 auto;text-align:center">
+      <span class="eyebrow">Bloom &amp; Co. · Opening soon</span>
+      <h1>Mother's Day flowers, minus the last-minute scramble.</h1>
+      <p>We're a family-run floral studio — three generations, one little shop on Hawthorne — and we're opening our online store just in time for Mother's Day.</p>
+
+      <div id="capture-form-wrap">
+        <form id="capture-form" class="capture-form" name="mothers-day" data-netlify="true" novalidate>
+          <input type="hidden" name="form-name" value="mothers-day">
+          <input type="text" name="bot-field" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label for="pl-name" class="visually-hidden">First name</label>
+          <input type="text" id="pl-name" class="f-name" name="name" placeholder="First name" autocomplete="given-name" required>
+          <label for="pl-email" class="visually-hidden">Email</label>
+          <input type="email" id="pl-email" class="f-email" name="email" placeholder="you@example.com" autocomplete="email" required>
+          <label for="pl-zip" class="visually-hidden">Zip code (optional)</label>
+          <input type="text" id="pl-zip" class="f-zip" name="zip" inputmode="numeric" maxlength="5" placeholder="Zip (optional)" autocomplete="postal-code">
+          <button type="submit" class="btn btn-accent">Get First Dibs</button>
+        </form>
+        <div id="pl-error" class="form-error hidden" style="max-width:520px;margin:16px auto 0;text-align:left" role="alert"></div>
+      </div>
+
+      <div id="pl-success" class="hidden" style="max-width:520px;margin:0 auto">
+        <div style="font-size:2.6rem">🌷</div>
+        <h2 style="color:#fff;font-size:1.5rem;margin-top:6px">You're on the list!</h2>
+        <p style="color:rgba(255,255,255,.9);margin:10px 0 4px">We'll email you the moment pre-orders open — with a little something extra for being first in line.</p>
+      </div>
+
+      <p class="fine-print">No spam, ever. Just one note when we open, plus a launch-day code.</p>
+
+      <!-- countdown -->
+      <div class="countdown mt-3" id="countdown" role="timer" aria-label="Countdown to Mother's Day">
+        <div class="count-cell"><span class="count-num" id="cd-days">00</span><span class="count-lbl">Days</span></div>
+        <div class="count-cell"><span class="count-num" id="cd-hours">00</span><span class="count-lbl">Hours</span></div>
+        <div class="count-cell"><span class="count-num" id="cd-minutes">00</span><span class="count-lbl">Minutes</span></div>
+        <div class="count-cell"><span class="count-num" id="cd-seconds">00</span><span class="count-lbl">Seconds</span></div>
+      </div>
+      <p style="color:rgba(255,255,255,.8);font-size:.8rem;margin-top:14px">Until Mother's Day — bouquets sell fast, so being early matters.</p>
+    </div>
+  </section>
+
+  <!-- ================= WHAT'S COMING ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="center mb-3">
+        <span class="eyebrow">When we open</span>
+        <h2>Why you'll love ordering from us</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="trust-card" style="align-items:center">
+          <div class="ic">🚚</div>
+          <div>
+            <h3>Same-day delivery</h3>
+            <p>Order before 2pm in the Portland metro and it's on your mom's doorstep that evening.</p>
+          </div>
+        </div>
+        <div class="trust-card" style="align-items:center">
+          <div class="ic">✋</div>
+          <div>
+            <h3>Tied by hand, to order</h3>
+            <p>Every bouquet is cut and arranged the morning it goes out — never flowers that sat in a warehouse.</p>
+          </div>
+        </div>
+        <div class="trust-card" style="align-items:center">
+          <div class="ic">💌</div>
+          <div>
+            <h3>Family since 1962</h3>
+            <p>Three generations of florists. We treat every delivery like it's for our own family — because it probably is.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SOCIAL PROOF ================= -->
+  <section class="section alt-bg">
+    <div class="container">
+      <div class="ig-header">
+        <div class="ig-handle">
+          <div class="ig-avatar" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+          </div>
+          <div>
+            <h2 style="font-size:1.25rem">A peek at what's coming</h2>
+            <p style="font-size:.88rem;color:var(--ink-faint)">Follow <a data-dyn="instagram" href="https://www.instagram.com/" target="_blank" rel="noopener" style="text-decoration:underline">@bloomandco.studio</a> for daily blooms</p>
+          </div>
+        </div>
+      </div>
+      <div class="ig-grid ig-grid-3" id="ig-teaser"><!-- filled by js/prelaunch.js --></div>
+      <div class="grid grid-3 mt-3">
+        <div class="quote-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>"Ordered at 11am, bouquet on my mom's doorstep by 3. She cried. Worth every penny."</blockquote>
+          <div class="who">— Jenna R., SE Portland</div>
+        </div>
+        <div class="quote-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>"They did all the flowers for our wedding and it looked like a fairytale."</blockquote>
+          <div class="who">— Marcus &amp; Dee, Wedding Clients</div>
+        </div>
+        <div class="quote-card">
+          <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>"My monthly 'Just Because' bouquet is the highlight of my kitchen table."</blockquote>
+          <div class="who">— Priya S., Happy Repeater</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FINAL CTA ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="zip-wrap" style="background:linear-gradient(120deg,var(--blush-600),var(--blush-500))">
+        <span class="eyebrow" style="color:var(--blush-100)">Be first in line</span>
+        <h2>Mother's Day sells out. Don't be the one scrambling.</h2>
+        <p>Join the list today and you'll get first access to pre-orders — before the bouquets are gone.</p>
+        <a href="#capture-form" class="btn btn-light btn-lg">Join the List</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand" style="gap:10px">
+            <img src="assets/images/flower-mark.svg" alt="" width="30" height="30" style="filter:brightness(2.4)">
+            <span class="brand-name">Bloom &amp; Co.<small>Floral Studio</small></span>
+          </a>
+          <p class="brand-desc">A family-run flower shop on Hawthorne Boulevard — three generations of hand-tied bouquets, made to order with love.</p>
+          <div class="social-row">
+            <a data-dyn="instagramHref" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H6v3h3v9h3v-9h2.5l.5-3H12V6.5a.5.5 0 0 1 .5-.5H15z"/></svg>
+            </a>
+            <a data-dyn="emailHref" href="mailto:hello@bloomandco.example" aria-label="Email us">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop Bouquets</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit Us</h4>
+          <ul>
+            <li><a data-dyn="address" href="https://maps.google.com/?q=Portland+OR" target="_blank" rel="noopener">2144 SE Hawthorne Blvd, Portland, OR 97214</a></li>
+            <li><a data-dyn="phoneHref" href="tel:+15035550142"><span data-dyn="phone">(503) 555-0142</span></a></li>
+            <li><a data-dyn="email" href="mailto:hello@bloomandco.example">hello@bloomandco.example</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <ul data-dyn="hours"></ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> Bloom &amp; Co. Floral Studio. Grown with love in Portland.</span>
+        <span>Same-day delivery · Order before 2pm</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/prelaunch.js"></script>
+</body>
+</html>
